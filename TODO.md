@@ -1,0 +1,1 @@
+# Git Push Plan for AI-Roast-or-Compliment-Generator\n\n## Pending Steps:\n1. [ ] Check/install gh CLI\n2. [ ] git init\n3. [ ] git remote add origin\n4. [ ] git add .\n5. [ ] git commit -m \"Initial commit\"\n6. [ ] git branch -M main && git push -u origin main\n7. [ ] Verify repo\n\n## Completed: None\n
